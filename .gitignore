@@ -1,0 +1,27 @@
+# Secrets - never commit
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dist/
+build/
+*.log
+*.db
+*.sqlite
+
+# Node / Frontend build
+node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Docker
+*.tar
+
+# OS
+.DS_Store
+Thumbs.db
